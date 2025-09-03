@@ -1,0 +1,3 @@
+hey this is a method to create a file dynamically in py but remember 
+to select the mode 'w' for file creation,
+ and it also used for normally opening a file
